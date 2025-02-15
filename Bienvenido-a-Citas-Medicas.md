@@ -14,31 +14,31 @@ Diagrama de fl Diagrama de flujo.pdf ujo de la entrega anterior
 El flujo del programa sigue los siguientes pasos principales:
 
 ## Inicio del programa.
-Validación de la estructura de archivos en db.
-Despliegue del menú principal:
-Gestión de Doctores.
-Gestión de Pacientes.
-Gestión de citas.
-Ejecución de la opción seleccionada.
-Cierre del programa.
-Descripción de clases:
-ClaseDBFileValidator
-Propósito: Verificar y crear la estructura de archivos en la carpeta db.
-Principales métodos:
-verificarOCrearArchivosDB(): Valida la existencia de archivos requeridos y los crea si faltan.
-ClaseApp
-Propósito: Clase principal que inicia la aplicación.
-Principales métodos:
-main(String[] args): Punto de entrada del programa.
-ClaseMenu
-Propósito: Mostrar y manejar las opciones del menú principal.
-Principales métodos:
-mostrarMenuPrincipal(): Despliega el menú principal.
-gestionarCitas(): Administra el flujo de operaciones relacionadas con citas.
-Guías
+# Validación de la estructura de archivos en db.
+# Despliegue del menú principal:
+# Gestión de Doctores.
+# Gestión de Pacientes.
+# Gestión de citas.
+# Ejecución de la opción seleccionada.
+# Cierre del programa.
+## Descripción de clases:
+## ClaseDBFileValidator
+# Propósito: Verificar y crear la estructura de archivos en la carpeta db.
+# Principales métodos:
+# verificarOCrearArchivosDB(): Valida la existencia de archivos requeridos y los crea si faltan.
+## ClaseApp
+# Propósito: Clase principal que inicia la aplicación.
+## Principales métodos:
+# main(String[] args): Punto de entrada del programa.
+## ClaseMenu
+# Propósito: Mostrar y manejar las opciones del menú principal.
+## Principales métodos:
+# mostrarMenuPrincipal(): Despliega el menú principal.
+# gestionarCitas(): Administra el flujo de operaciones relacionadas con citas.
+## Guías
 ## Configuración del entorno
 Instale [ [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) ] ( https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html ).
-# Clona el repositorio del proyecto:
+### Clona el repositorio del proyecto:
 ### git clone <https://github.com/Alejandro38-web/citas-medicas.git>
 ### cd <Gestion de citas medicas>
 ### Creación de un FAT JAR
