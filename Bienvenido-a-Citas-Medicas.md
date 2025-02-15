@@ -1,8 +1,8 @@
-Wiki - Documentación de la Aplicación de Gestión de Citas Médicas
-Acerca de
+## Wiki - Documentación de la Aplicación de Gestión de Citas Médicas
+## Acerca de
 Esta aplicación está diseñada para facilitar la gestión de citas en consultorios médicos, permitiendo registrar, consultar y modificar información de doctores, pacientes y citas.
 
-Características principales:
+## Características principales:
 Registro y gestión de doctores.
 Registro y consulta de pacientes.
 Creación, modificación y eliminación de citas médicas.
@@ -10,10 +10,10 @@ Validación automática de archivos de base de datos.
 Proyecto
 Diagrama de fl Diagrama de flujo.pdf ujo de la entrega anterior
 
-Diagrama de Flujo del Proyecto:
+## Diagrama de Flujo del Proyecto:
 El flujo del programa sigue los siguientes pasos principales:
 
-Inicio del programa.
+## Inicio del programa.
 Validación de la estructura de archivos en db.
 Despliegue del menú principal:
 Gestión de Doctores.
@@ -36,15 +36,15 @@ Principales métodos:
 mostrarMenuPrincipal(): Despliega el menú principal.
 gestionarCitas(): Administra el flujo de operaciones relacionadas con citas.
 Guías
-Configuración del entorno
+## Configuración del entorno
 Instale [ [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) ] ( https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html ).
-Clona el repositorio del proyecto:
-git clone 
-cd <Gestion de citas medicas>
-Creación de un FAT JAR
+# Clona el repositorio del proyecto:
+### git clone <https://github.com/Alejandro38-web/citas-medicas.git>
+### cd <Gestion de citas medicas>
+### Creación de un FAT JAR
 Si deseas un JAR ejecutable con todas las dependencias:
 
-Configure una tarea de construcción en IntelliJ.
+# Configure una tarea de construcción en IntelliJ.
 Alternativamente, usa:
 ./gradlew clean build  # Para Gradle
 mvn clean package       # Para Maven
